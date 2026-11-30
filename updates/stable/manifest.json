@@ -1,31 +1,31 @@
 {
-  "version": "1.3.31",
-  "build": 151,
+  "version": "1.3.32",
+  "build": 154,
   "channel": "stable",
   "minimumVersion": "1.0.0",
-  "releaseDate": "2026-11-28T10:19:45.651Z",
+  "releaseDate": "2026-11-30T04:16:16.563Z",
   "critical": false,
   "requiresInstaller": false,
   "components": {
     "frontend": {
-      "version": "1.3.31",
-      "package": "frontend-1.3.31.zip",
-      "sha256": "ec6e311f98929048002f3a2a552baa83c93fb85fcb6dfefa85585a1e7e7e74e6",
-      "sizeBytes": 1808963,
-      "downloadUrl": "https://github.com/hariomGiri/RetailPOS-Pro-Releases/releases/download/v1.3.31/frontend-1.3.31.zip"
+      "version": "1.3.32",
+      "package": "frontend-1.3.32.zip",
+      "sha256": "755808cc3662f72303c3fce4482745660972c724f1e1aabd81848c299078a306",
+      "sizeBytes": 1815808,
+      "downloadUrl": "https://github.com/hariomGiri/RetailPOS-Pro-Releases/releases/download/v1.3.32/frontend-1.3.32.zip"
     },
     "backend": {
-      "version": "1.3.31",
-      "package": "backend-1.3.31.zip",
-      "sha256": "205bb4851382fcea6cf1de1aa5ebe5b4e8d2708c8fd3e9182496169ad48e99e9",
-      "sizeBytes": 161574184,
-      "downloadUrl": "https://github.com/hariomGiri/RetailPOS-Pro-Releases/releases/download/v1.3.31/backend-1.3.31.zip"
+      "version": "1.3.32",
+      "package": "backend-1.3.32.zip",
+      "sha256": "a4de227a302bb87dad9d20ddb1b014f40ba8260f6247f5606a2b741ab400c7a6",
+      "sizeBytes": 161559903,
+      "downloadUrl": "https://github.com/hariomGiri/RetailPOS-Pro-Releases/releases/download/v1.3.32/backend-1.3.32.zip"
     }
   },
   "database": {
     "schemaVersion": 1,
     "migrationRequired": false
   },
-  "releaseNotes": "Release v1.3.31 (Build 151): Fixed bill GST extraction across split/footer/multi-box invoices, enabled 100% keyboard-only navigation across all Purchase Entry & AI Bill Import workflows, added per-row Selling Price / Margin All % controls, and made MRP optional/blank by default across OCR, Quick Create & Product Catalog.",
-  "signature": "53254add5a6ad6093f5e3cf7d1145bf4fc3bd4543eec920098ecd04f11e2d36c3366499d6e6a9c968be6751e81030c6076c553628903c6355ea802bb1d929304"
+  "releaseNotes": "Release v1.3.32 (Build 154): Fast POS search & multi-variant short-code picker, inline variant quick-picks, 2-decimal cart & inventory deduction parity, VariantSelectorModal dialog accessibility & session reset, lookup ownership & stale-Enter guards, Invoice Management omnibar & payment filter sync.",
+  "signature": "e083c486bd41980bdeb83ab13251dc76cc5f9715b4968c26fde599b5b866d817709f5a704e51665a7759be79e6e1931112230a628ee36dc767790c49be730d00"
 }
