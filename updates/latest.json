@@ -1,31 +1,31 @@
 {
-  "version": "1.3.32",
-  "build": 154,
+  "version": "1.3.33",
+  "build": 156,
   "channel": "stable",
   "minimumVersion": "1.0.0",
-  "releaseDate": "2026-11-30T04:16:16.563Z",
+  "releaseDate": "2026-12-01T04:57:19.620Z",
   "critical": false,
   "requiresInstaller": false,
   "components": {
     "frontend": {
-      "version": "1.3.32",
-      "package": "frontend-1.3.32.zip",
-      "sha256": "755808cc3662f72303c3fce4482745660972c724f1e1aabd81848c299078a306",
-      "sizeBytes": 1815808,
-      "downloadUrl": "https://github.com/hariomGiri/RetailPOS-Pro-Releases/releases/download/v1.3.32/frontend-1.3.32.zip"
+      "version": "1.3.33",
+      "package": "frontend-1.3.33.zip",
+      "sha256": "f1892fa424320a7b60ab0e3209213e1fd365cf6fed7112ca6f3bcfbd79c93b9a",
+      "sizeBytes": 1822925,
+      "downloadUrl": "https://github.com/hariomGiri/RetailPOS-Pro-Releases/releases/download/v1.3.33/frontend-1.3.33.zip"
     },
     "backend": {
-      "version": "1.3.32",
-      "package": "backend-1.3.32.zip",
-      "sha256": "a4de227a302bb87dad9d20ddb1b014f40ba8260f6247f5606a2b741ab400c7a6",
-      "sizeBytes": 161559903,
-      "downloadUrl": "https://github.com/hariomGiri/RetailPOS-Pro-Releases/releases/download/v1.3.32/backend-1.3.32.zip"
+      "version": "1.3.33",
+      "package": "backend-1.3.33.zip",
+      "sha256": "1357e1860d3d80dd1050246a76fa422ec528540f75187248f5fe6af438ed80d9",
+      "sizeBytes": 161561410,
+      "downloadUrl": "https://github.com/hariomGiri/RetailPOS-Pro-Releases/releases/download/v1.3.33/backend-1.3.33.zip"
     }
   },
   "database": {
     "schemaVersion": 1,
     "migrationRequired": false
   },
-  "releaseNotes": "Release v1.3.32 (Build 154): Fast POS search & multi-variant short-code picker, inline variant quick-picks, 2-decimal cart & inventory deduction parity, VariantSelectorModal dialog accessibility & session reset, lookup ownership & stale-Enter guards, Invoice Management omnibar & payment filter sync.",
-  "signature": "e083c486bd41980bdeb83ab13251dc76cc5f9715b4968c26fde599b5b866d817709f5a704e51665a7759be79e6e1931112230a628ee36dc767790c49be730d00"
+  "releaseNotes": "Release v1.3.33 (Build 156): All-age POS screen readability (Tools menu, A+ Comfort toggle, 4-column card grid with unclipped titles, tabular figures, larger cart targets, .just-added highlight, absolute More items below hint, Undo Clear, UDHAR Hindi cue, Alt+ArrowDown/Up cart scrolling, Alt+O Save & Print/Save Only toggle, and home-screen product pinning).",
+  "signature": "fb72bc06569ed5b5c26caea47b94f2ee34b83f0651fdbaf851f068b7be46bb4e14a92d82c1da9e5b55486db6d51a0db3af1ec63b49c4a9965c58cf98dd82ff00"
 }
