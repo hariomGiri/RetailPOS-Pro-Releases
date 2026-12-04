@@ -1,31 +1,31 @@
 {
-  "version": "1.3.33",
-  "build": 156,
+  "version": "1.3.34",
+  "build": 163,
   "channel": "stable",
   "minimumVersion": "1.0.0",
-  "releaseDate": "2026-12-01T04:57:19.620Z",
+  "releaseDate": "2026-12-04T14:05:14.750Z",
   "critical": false,
   "requiresInstaller": false,
   "components": {
     "frontend": {
-      "version": "1.3.33",
-      "package": "frontend-1.3.33.zip",
-      "sha256": "f1892fa424320a7b60ab0e3209213e1fd365cf6fed7112ca6f3bcfbd79c93b9a",
-      "sizeBytes": 1822925,
-      "downloadUrl": "https://github.com/hariomGiri/RetailPOS-Pro-Releases/releases/download/v1.3.33/frontend-1.3.33.zip"
+      "version": "1.3.34",
+      "package": "frontend-1.3.34.zip",
+      "sha256": "af44343ae3075d3f84e9d5b2d0b7c13f552816de8824a8cc0213d2d66933564b",
+      "sizeBytes": 1842692,
+      "downloadUrl": "https://github.com/hariomGiri/RetailPOS-Pro-Releases/releases/download/v1.3.34/frontend-1.3.34.zip"
     },
     "backend": {
-      "version": "1.3.33",
-      "package": "backend-1.3.33.zip",
-      "sha256": "1357e1860d3d80dd1050246a76fa422ec528540f75187248f5fe6af438ed80d9",
-      "sizeBytes": 161561410,
-      "downloadUrl": "https://github.com/hariomGiri/RetailPOS-Pro-Releases/releases/download/v1.3.33/backend-1.3.33.zip"
+      "version": "1.3.34",
+      "package": "backend-1.3.34.zip",
+      "sha256": "867622691f11b334f399fd96e7adddc0f13cd9a7de829d97f0363694c22659de",
+      "sizeBytes": 161570642,
+      "downloadUrl": "https://github.com/hariomGiri/RetailPOS-Pro-Releases/releases/download/v1.3.34/backend-1.3.34.zip"
     }
   },
   "database": {
     "schemaVersion": 1,
     "migrationRequired": false
   },
-  "releaseNotes": "Release v1.3.33 (Build 156): All-age POS screen readability (Tools menu, A+ Comfort toggle, 4-column card grid with unclipped titles, tabular figures, larger cart targets, .just-added highlight, absolute More items below hint, Undo Clear, UDHAR Hindi cue, Alt+ArrowDown/Up cart scrolling, Alt+O Save & Print/Save Only toggle, and home-screen product pinning).",
-  "signature": "fb72bc06569ed5b5c26caea47b94f2ee34b83f0651fdbaf851f068b7be46bb4e14a92d82c1da9e5b55486db6d51a0db3af1ec63b49c4a9965c58cf98dd82ff00"
+  "releaseNotes": "Release v1.3.34 (Build 163): Main POS direct Return/Blind Return/Return Mode & Return-Only Alt+W picker, Dashboard KPI/profit/stock-finder redesign & light-mode fixes, and end-to-end barcode scanning reliability fixes.",
+  "signature": "bae570e6ab7b02aca8ec32505ef811b853f23b2fee46832b42a1fde946eac4d97d9bebe04451560b8d1dc03c55a82e7b8ca0b51410d40511e3297ffbc751c707"
 }
