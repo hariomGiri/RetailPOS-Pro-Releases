@@ -1,31 +1,31 @@
 {
-  "version": "1.3.34",
-  "build": 163,
+  "version": "1.3.35",
+  "build": 165,
   "channel": "stable",
   "minimumVersion": "1.0.0",
-  "releaseDate": "2026-12-04T14:05:14.750Z",
+  "releaseDate": "2026-12-05T04:23:00.809Z",
   "critical": false,
   "requiresInstaller": false,
   "components": {
     "frontend": {
-      "version": "1.3.34",
-      "package": "frontend-1.3.34.zip",
-      "sha256": "af44343ae3075d3f84e9d5b2d0b7c13f552816de8824a8cc0213d2d66933564b",
-      "sizeBytes": 1842692,
-      "downloadUrl": "https://github.com/hariomGiri/RetailPOS-Pro-Releases/releases/download/v1.3.34/frontend-1.3.34.zip"
+      "version": "1.3.35",
+      "package": "frontend-1.3.35.zip",
+      "sha256": "3c97f665c2506bd76202f1f990d592b8f29ea35ab733fffa6b691349e924a7af",
+      "sizeBytes": 1848906,
+      "downloadUrl": "https://github.com/hariomGiri/RetailPOS-Pro-Releases/releases/download/v1.3.35/frontend-1.3.35.zip"
     },
     "backend": {
-      "version": "1.3.34",
-      "package": "backend-1.3.34.zip",
-      "sha256": "867622691f11b334f399fd96e7adddc0f13cd9a7de829d97f0363694c22659de",
-      "sizeBytes": 161570642,
-      "downloadUrl": "https://github.com/hariomGiri/RetailPOS-Pro-Releases/releases/download/v1.3.34/backend-1.3.34.zip"
+      "version": "1.3.35",
+      "package": "backend-1.3.35.zip",
+      "sha256": "98b3b5722a9474028efe312e66f969d737c2d02ae1a0e8efa29b562a19b74337",
+      "sizeBytes": 161574866,
+      "downloadUrl": "https://github.com/hariomGiri/RetailPOS-Pro-Releases/releases/download/v1.3.35/backend-1.3.35.zip"
     }
   },
   "database": {
     "schemaVersion": 1,
     "migrationRequired": false
   },
-  "releaseNotes": "Release v1.3.34 (Build 163): Main POS direct Return/Blind Return/Return Mode & Return-Only Alt+W picker, Dashboard KPI/profit/stock-finder redesign & light-mode fixes, and end-to-end barcode scanning reliability fixes.",
-  "signature": "bae570e6ab7b02aca8ec32505ef811b853f23b2fee46832b42a1fde946eac4d97d9bebe04451560b8d1dc03c55a82e7b8ca0b51410d40511e3297ffbc751c707"
+  "releaseNotes": "Release v1.3.35 (Build 165): Desktop runtime parity, clean backend teardown & relaunch, product variations integrity & bulk Excel grouping, and Variations & Sizes settings.",
+  "signature": "84eb42d8594084cbadb60aee33fe677643fd6eb0b6e0f2d7cdf278186ea77a5214f7ff827ad6515e2fc3f68194ca9baf260fb80f485aefffec4116d53259e807"
 }
