@@ -1,31 +1,31 @@
 {
-  "version": "1.3.35",
-  "build": 165,
+  "version": "1.3.36",
+  "build": 166,
   "channel": "stable",
   "minimumVersion": "1.0.0",
-  "releaseDate": "2026-12-05T04:23:00.809Z",
+  "releaseDate": "2026-12-12T04:11:39.794Z",
   "critical": false,
   "requiresInstaller": false,
   "components": {
     "frontend": {
-      "version": "1.3.35",
-      "package": "frontend-1.3.35.zip",
-      "sha256": "3c97f665c2506bd76202f1f990d592b8f29ea35ab733fffa6b691349e924a7af",
-      "sizeBytes": 1848906,
-      "downloadUrl": "https://github.com/hariomGiri/RetailPOS-Pro-Releases/releases/download/v1.3.35/frontend-1.3.35.zip"
+      "version": "1.3.36",
+      "package": "frontend-1.3.36.zip",
+      "sha256": "fdb224c501dade4de3c37394dc6c252cbea727620fe403949db48920e59b3fc0",
+      "sizeBytes": 1896184,
+      "downloadUrl": "https://github.com/hariomGiri/RetailPOS-Pro-Releases/releases/download/v1.3.36/frontend-1.3.36.zip"
     },
     "backend": {
-      "version": "1.3.35",
-      "package": "backend-1.3.35.zip",
-      "sha256": "98b3b5722a9474028efe312e66f969d737c2d02ae1a0e8efa29b562a19b74337",
-      "sizeBytes": 161574866,
-      "downloadUrl": "https://github.com/hariomGiri/RetailPOS-Pro-Releases/releases/download/v1.3.35/backend-1.3.35.zip"
+      "version": "1.3.36",
+      "package": "backend-1.3.36.zip",
+      "sha256": "1dc21b8721346c6eaea4890d7a41d01444803bf2a6e441f510e9ccaa6f64f07c",
+      "sizeBytes": 161612176,
+      "downloadUrl": "https://github.com/hariomGiri/RetailPOS-Pro-Releases/releases/download/v1.3.36/backend-1.3.36.zip"
     }
   },
   "database": {
     "schemaVersion": 1,
     "migrationRequired": false
   },
-  "releaseNotes": "Release v1.3.35 (Build 165): Desktop runtime parity, clean backend teardown & relaunch, product variations integrity & bulk Excel grouping, and Variations & Sizes settings.",
-  "signature": "84eb42d8594084cbadb60aee33fe677643fd6eb0b6e0f2d7cdf278186ea77a5214f7ff827ad6515e2fc3f68194ca9baf260fb80f485aefffec4116d53259e807"
+  "releaseNotes": "Release v1.3.36 (Build 166): Measured inventory hardening & POS roll/cut-piece/variable-barcode billing, POS meter auto-focus & F3 last-added product focus, Barcode Studio fixes, BillStaffDropdown UI polish, and clean desktop backend port cleanup.",
+  "signature": "4f81b89b21139c8c49b7786424fbb0f4cf31dd6c85ebc1cd3d98091b1b410e130133f03a6b4cfb62c03f844b72c697413566099747746958deea50d6dc72f500"
 }
