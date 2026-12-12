@@ -1,31 +1,31 @@
 {
-  "version": "1.3.36",
-  "build": 166,
+  "version": "1.3.37",
+  "build": 167,
   "channel": "stable",
   "minimumVersion": "1.0.0",
-  "releaseDate": "2026-12-12T04:11:39.794Z",
+  "releaseDate": "2026-12-12T10:36:56.941Z",
   "critical": false,
   "requiresInstaller": false,
   "components": {
     "frontend": {
-      "version": "1.3.36",
-      "package": "frontend-1.3.36.zip",
-      "sha256": "fdb224c501dade4de3c37394dc6c252cbea727620fe403949db48920e59b3fc0",
+      "version": "1.3.37",
+      "package": "frontend-1.3.37.zip",
+      "sha256": "10b8c23378260280714cf4de4a797690db9dfc50209616e70b1ccf8f96cd15fe",
       "sizeBytes": 1896184,
-      "downloadUrl": "https://github.com/hariomGiri/RetailPOS-Pro-Releases/releases/download/v1.3.36/frontend-1.3.36.zip"
+      "downloadUrl": "https://github.com/hariomGiri/RetailPOS-Pro-Releases/releases/download/v1.3.37/frontend-1.3.37.zip"
     },
     "backend": {
-      "version": "1.3.36",
-      "package": "backend-1.3.36.zip",
-      "sha256": "1dc21b8721346c6eaea4890d7a41d01444803bf2a6e441f510e9ccaa6f64f07c",
-      "sizeBytes": 161612176,
-      "downloadUrl": "https://github.com/hariomGiri/RetailPOS-Pro-Releases/releases/download/v1.3.36/backend-1.3.36.zip"
+      "version": "1.3.37",
+      "package": "backend-1.3.37.zip",
+      "sha256": "8a0d5ee91ea04f62a6926b1b800a08440fc566cf562c167dd4b2d504236c3bb4",
+      "sizeBytes": 161612174,
+      "downloadUrl": "https://github.com/hariomGiri/RetailPOS-Pro-Releases/releases/download/v1.3.37/backend-1.3.37.zip"
     }
   },
   "database": {
     "schemaVersion": 1,
     "migrationRequired": false
   },
-  "releaseNotes": "Release v1.3.36 (Build 166): Measured inventory hardening & POS roll/cut-piece/variable-barcode billing, POS meter auto-focus & F3 last-added product focus, Barcode Studio fixes, BillStaffDropdown UI polish, and clean desktop backend port cleanup.",
-  "signature": "4f81b89b21139c8c49b7786424fbb0f4cf31dd6c85ebc1cd3d98091b1b410e130133f03a6b4cfb62c03f844b72c697413566099747746958deea50d6dc72f500"
+  "releaseNotes": "Release v1.3.37 (Build 167): Fixed ReferenceError Cannot access order before initialization during POS catalog checkout when RollService or CutPieceService is active, preserving full roll/cut-piece deductions, meter auto-focus, and F3 last-added focus.",
+  "signature": "ace5ab40435b5d2a029b2c934725cbddc03163e9ecf4388f832b880e5d7812e86a74e82cc0be386c59c5b3c70307bc9d2a7d6d1f7b95b1d215f598ca95560c05"
 }
