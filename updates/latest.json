@@ -1,31 +1,31 @@
 {
-  "version": "1.3.37",
-  "build": 167,
+  "version": "1.3.38",
+  "build": 168,
   "channel": "stable",
   "minimumVersion": "1.0.0",
-  "releaseDate": "2026-12-12T10:36:56.941Z",
+  "releaseDate": "2026-12-21T08:28:58.986Z",
   "critical": false,
   "requiresInstaller": false,
   "components": {
     "frontend": {
-      "version": "1.3.37",
-      "package": "frontend-1.3.37.zip",
-      "sha256": "10b8c23378260280714cf4de4a797690db9dfc50209616e70b1ccf8f96cd15fe",
-      "sizeBytes": 1896184,
-      "downloadUrl": "https://github.com/hariomGiri/RetailPOS-Pro-Releases/releases/download/v1.3.37/frontend-1.3.37.zip"
+      "version": "1.3.38",
+      "package": "frontend-1.3.38.zip",
+      "sha256": "5d664bc9a2652233b156b1f9e6acdb791267266c307de0c1661bc7df091ba501",
+      "sizeBytes": 1933804,
+      "downloadUrl": "https://github.com/hariomGiri/RetailPOS-Pro-Releases/releases/download/v1.3.38/frontend-1.3.38.zip"
     },
     "backend": {
-      "version": "1.3.37",
-      "package": "backend-1.3.37.zip",
-      "sha256": "8a0d5ee91ea04f62a6926b1b800a08440fc566cf562c167dd4b2d504236c3bb4",
-      "sizeBytes": 161612174,
-      "downloadUrl": "https://github.com/hariomGiri/RetailPOS-Pro-Releases/releases/download/v1.3.37/backend-1.3.37.zip"
+      "version": "1.3.38",
+      "package": "backend-1.3.38.zip",
+      "sha256": "8de675804d598555b89cc5d3c5f97caa13cafce0ce08288b31a8bec6145b3402",
+      "sizeBytes": 161622042,
+      "downloadUrl": "https://github.com/hariomGiri/RetailPOS-Pro-Releases/releases/download/v1.3.38/backend-1.3.38.zip"
     }
   },
   "database": {
     "schemaVersion": 1,
     "migrationRequired": false
   },
-  "releaseNotes": "Release v1.3.37 (Build 167): Fixed ReferenceError Cannot access order before initialization during POS catalog checkout when RollService or CutPieceService is active, preserving full roll/cut-piece deductions, meter auto-focus, and F3 last-added focus.",
-  "signature": "ace5ab40435b5d2a029b2c934725cbddc03163e9ecf4388f832b880e5d7812e86a74e82cc0be386c59c5b3c70307bc9d2a7d6d1f7b95b1d215f598ca95560c05"
+  "releaseNotes": "Release v1.3.38 (Build 168): B2B POS Main-POS payment shortcuts & modals (F5 Cash, Alt+U UPI QR, Alt+D Udhar, F9 Split/Bank), Invoice amend/merge, and bright-mode UI contrast & POS layout fixes.",
+  "signature": "45e7b603fc8c1dd702fdb459b9f079622ba5a2693d6a4f64277423036d28d9ecd9b67ef4605212195fe175f6c6c41dd516abd7d385f9e3614b72be29cf983c0a"
 }
