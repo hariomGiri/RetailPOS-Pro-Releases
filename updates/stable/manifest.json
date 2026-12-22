@@ -1,31 +1,31 @@
 {
-  "version": "1.3.38",
-  "build": 168,
+  "version": "1.3.39",
+  "build": 169,
   "channel": "stable",
   "minimumVersion": "1.0.0",
-  "releaseDate": "2026-12-21T08:28:58.986Z",
+  "releaseDate": "2026-12-22T15:52:59.935Z",
   "critical": false,
   "requiresInstaller": false,
   "components": {
     "frontend": {
-      "version": "1.3.38",
-      "package": "frontend-1.3.38.zip",
-      "sha256": "5d664bc9a2652233b156b1f9e6acdb791267266c307de0c1661bc7df091ba501",
-      "sizeBytes": 1933804,
-      "downloadUrl": "https://github.com/hariomGiri/RetailPOS-Pro-Releases/releases/download/v1.3.38/frontend-1.3.38.zip"
+      "version": "1.3.39",
+      "package": "frontend-1.3.39.zip",
+      "sha256": "f373fc14190243e28042ef7621206c6fe139b6a4ba1aee437a451d6113b62199",
+      "sizeBytes": 2149762,
+      "downloadUrl": "https://github.com/hariomGiri/RetailPOS-Pro-Releases/releases/download/v1.3.39/frontend-1.3.39.zip"
     },
     "backend": {
-      "version": "1.3.38",
-      "package": "backend-1.3.38.zip",
-      "sha256": "8de675804d598555b89cc5d3c5f97caa13cafce0ce08288b31a8bec6145b3402",
-      "sizeBytes": 161622042,
-      "downloadUrl": "https://github.com/hariomGiri/RetailPOS-Pro-Releases/releases/download/v1.3.38/backend-1.3.38.zip"
+      "version": "1.3.39",
+      "package": "backend-1.3.39.zip",
+      "sha256": "d99c1fb36f7c49a614eed1ce37b5c8cb22e417e6e077ec0597dddbdb1831d873",
+      "sizeBytes": 161643111,
+      "downloadUrl": "https://github.com/hariomGiri/RetailPOS-Pro-Releases/releases/download/v1.3.39/backend-1.3.39.zip"
     }
   },
   "database": {
     "schemaVersion": 1,
     "migrationRequired": false
   },
-  "releaseNotes": "Release v1.3.38 (Build 168): B2B POS Main-POS payment shortcuts & modals (F5 Cash, Alt+U UPI QR, Alt+D Udhar, F9 Split/Bank), Invoice amend/merge, and bright-mode UI contrast & POS layout fixes.",
-  "signature": "45e7b603fc8c1dd702fdb459b9f079622ba5a2693d6a4f64277423036d28d9ecd9b67ef4605212195fe175f6c6c41dd516abd7d385f9e3614b72be29cf983c0a"
+  "releaseNotes": "Release v1.3.39: Offline SQLite fresh-install fix (init-schema.sql), redesigned multi-sector Splash/Login/Onboarding UI, white-label onboarding defaults, onboarding 15-day auto-trial, and subscription expiry alerts with WhatsApp support (+91 8726862025).",
+  "signature": "d2c1b90271c0fa2f471454b9ccdc932bd04351b87404726bf522d3ae1e7c2efc13cf9201b51292a7d9c0f8089c8e36fbca01c641e33264890474ffce429f4808"
 }
