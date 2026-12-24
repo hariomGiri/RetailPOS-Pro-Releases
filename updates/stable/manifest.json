@@ -1,31 +1,31 @@
 {
-  "version": "1.3.39",
-  "build": 169,
+  "version": "1.3.40",
+  "build": 170,
   "channel": "stable",
   "minimumVersion": "1.0.0",
-  "releaseDate": "2026-12-22T15:52:59.935Z",
+  "releaseDate": "2026-12-24T08:32:34.018Z",
   "critical": false,
   "requiresInstaller": false,
   "components": {
     "frontend": {
-      "version": "1.3.39",
-      "package": "frontend-1.3.39.zip",
-      "sha256": "f373fc14190243e28042ef7621206c6fe139b6a4ba1aee437a451d6113b62199",
-      "sizeBytes": 2149762,
-      "downloadUrl": "https://github.com/hariomGiri/RetailPOS-Pro-Releases/releases/download/v1.3.39/frontend-1.3.39.zip"
+      "version": "1.3.40",
+      "package": "frontend-1.3.40.zip",
+      "sha256": "0eecc9c5f6d1bb4df8633b5f8b1d27f1ead5f25bf6ca0fbee978e336a1702f67",
+      "sizeBytes": 2151769,
+      "downloadUrl": "https://github.com/hariomGiri/RetailPOS-Pro-Releases/releases/download/v1.3.40/frontend-1.3.40.zip"
     },
     "backend": {
-      "version": "1.3.39",
-      "package": "backend-1.3.39.zip",
-      "sha256": "d99c1fb36f7c49a614eed1ce37b5c8cb22e417e6e077ec0597dddbdb1831d873",
-      "sizeBytes": 161643111,
-      "downloadUrl": "https://github.com/hariomGiri/RetailPOS-Pro-Releases/releases/download/v1.3.39/backend-1.3.39.zip"
+      "version": "1.3.40",
+      "package": "backend-1.3.40.zip",
+      "sha256": "32116e9f1f1349ab2fa9f34c0d453bf26133addd1f737044cfccd9ada8d811f9",
+      "sizeBytes": 161644291,
+      "downloadUrl": "https://github.com/hariomGiri/RetailPOS-Pro-Releases/releases/download/v1.3.40/backend-1.3.40.zip"
     }
   },
   "database": {
     "schemaVersion": 1,
     "migrationRequired": false
   },
-  "releaseNotes": "Release v1.3.39: Offline SQLite fresh-install fix (init-schema.sql), redesigned multi-sector Splash/Login/Onboarding UI, white-label onboarding defaults, onboarding 15-day auto-trial, and subscription expiry alerts with WhatsApp support (+91 8726862025).",
-  "signature": "d2c1b90271c0fa2f471454b9ccdc932bd04351b87404726bf522d3ae1e7c2efc13cf9201b51292a7d9c0f8089c8e36fbca01c641e33264890474ffce429f4808"
+  "releaseNotes": "Release v1.3.40: Redesigned top header & zoom pill, flicker-free OTA update progress, clean boot-time OTA relaunch handoff, Held Bills delete undo (Ctrl+Z/U), and POS cleared-bill Ctrl+Z undo.",
+  "signature": "6702fd78d22594e8a4bd90ebba81d52cc17587f4154fefac5d4cb044045b3f2bc40a0de78365a2639f9b1f2744582de44fb6f6f1965481f703992dea70fb2800"
 }
